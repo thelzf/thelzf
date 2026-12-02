@@ -21,42 +21,42 @@
     <circle cx="64" cy="119" r="7" fill="#4F5D95"/>
     <text x="86" y="125" class="language">PHP</text>
     <rect x="300" y="107" width="800" height="17" rx="8.5" fill="#0d1d31"/>
-    <rect x="300" y="107" width="254" height="17" rx="8.5" fill="#4F5D95"/>
-    <text x="1140" y="125" class="percent">31.7%</text>
+    <rect x="300" y="107" width="238" height="17" rx="8.5" fill="#4F5D95"/>
+    <text x="1140" y="125" class="percent">29.7%</text>
   </g>
   <g>
     <circle cx="64" cy="162" r="7" fill="#f1e05a"/>
     <text x="86" y="168" class="language">JavaScript</text>
     <rect x="300" y="150" width="800" height="17" rx="8.5" fill="#0d1d31"/>
-    <rect x="300" y="150" width="188" height="17" rx="8.5" fill="#f1e05a"/>
-    <text x="1140" y="168" class="percent">23.5%</text>
+    <rect x="300" y="150" width="184" height="17" rx="8.5" fill="#f1e05a"/>
+    <text x="1140" y="168" class="percent">23.0%</text>
   </g>
   <g>
     <circle cx="64" cy="205" r="7" fill="#00B4AB"/>
     <text x="86" y="211" class="language">Dart</text>
     <rect x="300" y="193" width="800" height="17" rx="8.5" fill="#0d1d31"/>
-    <rect x="300" y="193" width="125" height="17" rx="8.5" fill="#00B4AB"/>
-    <text x="1140" y="211" class="percent">15.6%</text>
+    <rect x="300" y="193" width="118" height="17" rx="8.5" fill="#00B4AB"/>
+    <text x="1140" y="211" class="percent">14.7%</text>
   </g>
   <g>
     <circle cx="64" cy="248" r="7" fill="#663399"/>
     <text x="86" y="254" class="language">CSS</text>
     <rect x="300" y="236" width="800" height="17" rx="8.5" fill="#0d1d31"/>
-    <rect x="300" y="236" width="89" height="17" rx="8.5" fill="#663399"/>
-    <text x="1140" y="254" class="percent">11.1%</text>
+    <rect x="300" y="236" width="98" height="17" rx="8.5" fill="#663399"/>
+    <text x="1140" y="254" class="percent">12.3%</text>
   </g>
   <g>
-    <circle cx="64" cy="291" r="7" fill="#3572A5"/>
-    <text x="86" y="297" class="language">Python</text>
+    <circle cx="64" cy="291" r="7" fill="#3178c6"/>
+    <text x="86" y="297" class="language">TypeScript</text>
     <rect x="300" y="279" width="800" height="17" rx="8.5" fill="#0d1d31"/>
-    <rect x="300" y="279" width="73" height="17" rx="8.5" fill="#3572A5"/>
-    <text x="1140" y="297" class="percent">9.1%</text>
+    <rect x="300" y="279" width="94" height="17" rx="8.5" fill="#3178c6"/>
+    <text x="1140" y="297" class="percent">11.8%</text>
   </g>
   <g>
-    <circle cx="64" cy="334" r="7" fill="#C1F12E"/>
-    <text x="86" y="340" class="language">Batchfile</text>
+    <circle cx="64" cy="334" r="7" fill="#3572A5"/>
+    <text x="86" y="340" class="language">Python</text>
     <rect x="300" y="322" width="800" height="17" rx="8.5" fill="#0d1d31"/>
-    <rect x="300" y="322" width="72" height="17" rx="8.5" fill="#C1F12E"/>
-    <text x="1140" y="340" class="percent">9.0%</text>
+    <rect x="300" y="322" width="68" height="17" rx="8.5" fill="#3572A5"/>
+    <text x="1140" y="340" class="percent">8.5%</text>
   </g>
 </svg>
