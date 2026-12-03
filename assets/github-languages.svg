@@ -42,15 +42,15 @@
     <circle cx="64" cy="248" r="7" fill="#663399"/>
     <text x="86" y="254" class="language">CSS</text>
     <rect x="300" y="236" width="800" height="17" rx="8.5" fill="#0d1d31"/>
-    <rect x="300" y="236" width="98" height="17" rx="8.5" fill="#663399"/>
-    <text x="1140" y="254" class="percent">12.3%</text>
+    <rect x="300" y="236" width="99" height="17" rx="8.5" fill="#663399"/>
+    <text x="1140" y="254" class="percent">12.4%</text>
   </g>
   <g>
     <circle cx="64" cy="291" r="7" fill="#3178c6"/>
     <text x="86" y="297" class="language">TypeScript</text>
     <rect x="300" y="279" width="800" height="17" rx="8.5" fill="#0d1d31"/>
     <rect x="300" y="279" width="94" height="17" rx="8.5" fill="#3178c6"/>
-    <text x="1140" y="297" class="percent">11.8%</text>
+    <text x="1140" y="297" class="percent">11.7%</text>
   </g>
   <g>
     <circle cx="64" cy="334" r="7" fill="#3572A5"/>
