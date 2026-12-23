@@ -9,6 +9,7 @@ test('dashboard workflow has safe triggers and minimum permissions', async () =>
   );
 
   assert.match(workflow, /^\s*schedule:/m);
+  assert.match(workflow, /cron: '17 \*\/3 \* \* \*'/);
   assert.match(workflow, /^\s*workflow_dispatch:/m);
   assert.match(workflow, /^\s*contents: write/m);
   assert.match(workflow, /node-version: ['"]?20['"]?/);
