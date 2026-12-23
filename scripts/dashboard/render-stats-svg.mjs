@@ -15,7 +15,7 @@ export function renderStatsSvg(data) {
     ['REPOSITÓRIOS', data.metrics.repositories],
     ['FOLLOWERS', data.metrics.followers],
     ['STARS', data.metrics.stars],
-    [`COMMITS EM ${data.year}`, data.metrics.commitsThisYear],
+    [`COMMITS PÚBLICOS ${data.year}`, data.metrics.commitsThisYear],
     [`CONTRIBUIÇÕES EM ${data.year}`, data.metrics.contributionsThisYear],
   ];
 

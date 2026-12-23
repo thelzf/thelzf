@@ -16,7 +16,7 @@ test('renders profile metrics in a standalone SVG gadget', () => {
   assert.match(svg, /REPOSITÓRIOS/);
   assert.match(svg, /FOLLOWERS/);
   assert.match(svg, /STARS/);
-  assert.match(svg, /COMMITS EM 2026/);
+  assert.match(svg, /COMMITS PÚBLICOS 2026/);
   assert.match(svg, /CONTRIBUIÇÕES EM 2026/);
   assert.match(svg, />52<\/text>/);
   assert.match(svg, /Luiz &amp; Felipe/);
