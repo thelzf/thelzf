@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
-import { renderDashboard } from '../scripts/dashboard/render-dashboard.mjs';
+import { heatLevels, renderDashboard } from '../scripts/dashboard/render-dashboard.mjs';
 
 test('renders only the visual contribution calendar', async () => {
   const data = JSON.parse(
@@ -25,4 +25,16 @@ test('renders only the visual contribution calendar', async () => {
   ]) {
     assert.match(svg, new RegExp(color));
   }
+});
+
+test('keeps every heat level in use when a single day spikes', () => {
+  const counts = [0, 1, 2, 3, 4, 5, 6, 7, 1109];
+  const levelOf = heatLevels([{ days: counts.map((count) => ({ count })) }]);
+
+  assert.deepEqual(counts.map(levelOf), [0, 1, 1, 2, 2, 3, 3, 4, 4]);
+});
+
+test('renders an empty calendar without active days', () => {
+  assert.equal(heatLevels([{ days: [{ count: 0 }] }])(0), 0);
+  assert.equal(heatLevels([])(0), 0);
 });

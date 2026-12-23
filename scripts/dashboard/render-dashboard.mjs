@@ -1,10 +1,4 @@
-const HEAT_COLORS = {
-  NONE: '#0d1829',
-  FIRST_QUARTILE: '#0c2d6b',
-  SECOND_QUARTILE: '#0754b8',
-  THIRD_QUARTILE: '#1684ff',
-  FOURTH_QUARTILE: '#54c7ff',
-};
+const HEAT_COLORS = ['#0d1829', '#0c2d6b', '#0754b8', '#1684ff', '#54c7ff'];
 
 const escapeXml = (value) =>
   String(value)
@@ -17,7 +11,24 @@ const escapeXml = (value) =>
 const formatNumber = (value) =>
   new Intl.NumberFormat('pt-BR').format(Number(value) || 0);
 
+// O nível do GitHub é relativo ao maior dia do ano, então um único pico deixa
+// todos os outros dias na cor mais escura. Aqui os dias ativos são divididos em
+// quartis, e o pico conta apenas como mais um dia.
+export function heatLevels(calendar) {
+  const active = calendar
+    .flatMap((week) => week.days.map((day) => day.count))
+    .filter((count) => count > 0)
+    .sort((left, right) => left - right);
+  const limits = [0.25, 0.5, 0.75].map(
+    (share) => active[Math.ceil(active.length * share) - 1],
+  );
+
+  return (count) =>
+    count > 0 ? 1 + limits.filter((limit) => count > limit).length : 0;
+}
+
 function contributionGrid(calendar) {
+  const levelOf = heatLevels(calendar);
   const weekCount = Math.max(calendar.length, 1);
   const cell = Math.min(17, Math.floor(1020 / weekCount));
   const square = Math.max(8, cell - 4);
@@ -27,7 +38,7 @@ function contributionGrid(calendar) {
       week.days.map((day) => {
         const x = 112 + weekIndex * cell;
         const y = 118 + day.weekday * 20;
-        const color = HEAT_COLORS[day.level] || HEAT_COLORS.NONE;
+        const color = HEAT_COLORS[levelOf(day.count)];
         return `<rect x="${x}" y="${y}" width="${square}" height="${square}" rx="3" fill="${color}"><title>${escapeXml(day.date)}: ${formatNumber(day.count)} contribuições</title></rect>`;
       }),
     )
@@ -73,7 +84,7 @@ export function renderDashboard(data) {
   ${contributionGrid(data.calendar)}
   <g transform="translate(886 260)">
     <text x="0" y="11" class="muted">MENOS</text>
-    ${Object.values(HEAT_COLORS).map((color, index) => `<rect x="${68 + index * 25}" y="0" width="16" height="16" rx="4" fill="${color}"/>`).join('')}
+    ${HEAT_COLORS.map((color, index) => `<rect x="${68 + index * 25}" y="0" width="16" height="16" rx="4" fill="${color}"/>`).join('')}
     <text x="208" y="11" class="muted">MAIS</text>
   </g>
 </svg>
